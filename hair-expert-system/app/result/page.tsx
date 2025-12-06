@@ -62,7 +62,7 @@ export default function Result() {
         alt="top"
         className="absolute top-0 left-0 w-full z-10"
       />
-      <nav className="flex flex-row justify-start absolute top-0 left-0 w-full h-20 z-20 sm:px-8 md:px-16">
+      <nav className="flex flex-row justify-start absolute top-0 left-0 w-full h-20 z-20 px-8 sm:px-8 md:px-16">
         <img src="/img/logo.png" alt="Logo" className="h-7 mt-7" />
         <h2 className="ml-4 mt-7.5 text-lg font-semibold text-[#5b2882]">
           HairExpert

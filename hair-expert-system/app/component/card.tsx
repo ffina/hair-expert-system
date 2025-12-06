@@ -1,9 +1,9 @@
-export default function Card({ title }: { title: string }) {
+export default function Card({ title, imageUrl }: { title: string, imageUrl: string }) {
   return (
     <div className="cursor-pointer bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
       <img
-        src="/img/LogoTekdok.png"
-        alt="icon content"
+        src={imageUrl} 
+        alt={`icon untuk ${title}`}
         className="mx-auto mt-4 w-20"
       />
 
