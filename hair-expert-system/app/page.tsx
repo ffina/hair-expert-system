@@ -55,10 +55,23 @@ export default function Home() {
               Mulai Test
               <ArrowRightIcon className="w-5 h-5 ml-2" />
             </button>
-            <button className="cursor-pointer flex items-center justify-center border border-[#bd5ee6] bg-white max-w-fit shadow-xl shadow-purple-500/40 rounded-4xl mt-8 px-12 py-2 text-[#413D6C] hover:bg-[#bd5ee6] hover:text-white hover:-translate-y-1 transition-all duration-300">
+            {/* <button className="cursor-pointer flex items-center justify-center border border-[#bd5ee6] bg-white max-w-fit shadow-xl shadow-purple-500/40 rounded-4xl mt-8 px-12 py-2 text-[#413D6C] hover:bg-[#bd5ee6] hover:text-white hover:-translate-y-1 transition-all duration-300">
               Video Demo
               <VideoCameraIcon className="w-5 h-5 ml-2" />
-            </button>
+            </button> */}
+            <a 
+              href="https://youtu.be/p8Gux5rmRbg" 
+              target="_blank"
+              rel="noopener noreferrer"
+              className="cursor-pointer flex items-center justify-center 
+                         border border-[#bd5ee6] bg-white max-w-fit shadow-xl shadow-purple-500/40 
+                         rounded-4xl mt-8 px-12 py-2 text-[#413D6C] 
+                         hover:bg-[#bd5ee6] hover:text-white hover:-translate-y-1 
+                         transition-all duration-300"
+            >
+                Video Demo
+                <VideoCameraIcon className="w-5 h-5 ml-2" />
+            </a>
           </div>
         </main>
       </div>
